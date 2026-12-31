@@ -5,7 +5,7 @@
 • Built a logistic regression model using Python to predict loan delinquency risk. 
 • Performed data preprocessing, feature engineering, and model evaluation to improve prediction performance. 
 
-# row data
+# row data / csv.file
 
 [Loan Delinquent Dataset.csv](https://github.com/user-attachments/files/37056033/Loan.Delinquent.Dataset.csv)
 
