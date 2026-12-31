@@ -27,7 +27,7 @@
 that's the complete scikit-learn workflow,
 understand this flow, and ML steps feeling confusing.
 
-## Model Evaluation Summary
+## Model Evaluation Summary / final report 
 1. Confusion Matrix:
 
 a. Train Set:
