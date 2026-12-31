@@ -7,4 +7,5 @@
 
 # row data
 
-[logistic_regression.ipynb](https://github.com/user-attachments/files/37055990/logistic_regression.ipynb)
+[Loan Delinquent Dataset.csv](https://github.com/user-attachments/files/37056033/Loan.Delinquent.Dataset.csv)
+
